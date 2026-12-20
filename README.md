@@ -68,7 +68,7 @@
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" alt="Chart Increasing" width="30" />  GitHub Stats
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/godragun/godragun/output/github-streak.svg?v=1797650826" alt="GitHub streak" />
+  <img src="https://raw.githubusercontent.com/godragun/godragun/output/github-streak.svg?v=1797736042" alt="GitHub streak" />
 </p>
 
 ---
@@ -76,7 +76,7 @@
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" alt="Snake" width="30" /> Contribution Graph
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/godragun/godragun/output/github-contribution-grid-snake-dark.svg?v=1797650826" alt="github contribution snake" width="100%" />
+  <img src="https://raw.githubusercontent.com/godragun/godragun/output/github-contribution-grid-snake-dark.svg?v=1797736042" alt="github contribution snake" width="100%" />
 </div>
 
 ---
